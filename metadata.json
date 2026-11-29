@@ -1,0 +1,6 @@
+{
+  "name": "DUB Farewatch",
+  "description": "Automated daily flight scanner AI agent monitoring cheap 1-adult departures from Dublin Airport (DUB) via the Apify Amadeus Self-Service API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
